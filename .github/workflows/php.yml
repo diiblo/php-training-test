@@ -18,7 +18,7 @@ jobs:
     - name: Setup PHP
       uses: shivammathur/setup-php@v2
       with:
-        php-version: '8.2' # Ta version de PHP
+        php-version: '8.3' # Ta version de PHP
 
     # 3. On télécharge les bibliothèques (PHPUnit, etc.)
     - name: Install dependencies

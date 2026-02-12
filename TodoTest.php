@@ -19,7 +19,7 @@ class TodoTest extends TestCase
         $this->user->fname = "Jean";
         $this->user->lname = "Dupont";
         $this->user->password = "Password123!";
-        $this->user->bdate = "1998-01-01";
+        $this->user->bdate = "1999-01-01";
 
         $this->emailServiceMock = $this->createMock(EmailSenderService::class);
     }
