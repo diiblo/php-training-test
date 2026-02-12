@@ -1,0 +1,2 @@
+User/Pass : db/db or root/root
+host :  db:3306 -> 127.0.0.1:55003
