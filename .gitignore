@@ -1,0 +1,29 @@
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+*.cache
+.cache/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
