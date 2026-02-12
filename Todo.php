@@ -38,7 +38,7 @@ class Todo{
                 throw new Exception("Vous devez attendre 30 secondes entre chaque item");
             }
         }
-        if( preg_match('/^.{0,1000}$/', $this->item->content)){
+        if( !preg_match('/^.{0,1000}$/', $this->item->content)){
             throw new Exception("Le contenu de l'item ne dois pas dépasser 1000 caractères");
         }
         foreach ($this->item as $item) {
